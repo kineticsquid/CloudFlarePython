@@ -83,6 +83,11 @@ Once deployed, you can attach it to a custom subdomain (like `api.kristinkellerm
 
 ## GitHub Build Integration
 
+### GitHub Cloudflare Permission
+
+In GitHub, go to Settings - Applications - Installed GitHub Apps - Cloudflare Workers and Pages - Configure. Under Repository access, confirm your repository is explicitly selected (or set to All repositories) and click Save. If it is already selected, disconnect and reconnect the Git repository inside Cloudflare under Settings - Build.
+Verification: Push a small test commit (such as a comment change in my-python-app/src/) and check Deployments - View build history in Cloudflare to confirm a new build appears.
+
 ### Cloudflare Workers Builds (Native Git Integration)
 If you prefer not to manage a YAML file or API tokens, you can connect your repository directly inside Cloudflare:   
 - Open your Worker in the Cloudflare dashboard under Workers & Pages.
